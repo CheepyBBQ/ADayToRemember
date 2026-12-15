@@ -1003,14 +1003,27 @@
   <div class="container">
     <h2>Download Project</h2>
     <h1>Get the latest files or executable for the project below.</h1>
-    <!-- Add your download link/button here -->
-    <a href="https://github.com/CheepyBBQ/ADayToRemember/releases/download/ADTR/ADaytoRemember-1.0-pc.zip" class="btn btn-primary" download>Download Windows (.zip)</a>
-    <a href="https://github.com/CheepyBBQ/ADayToRemember/releases/download/ADTR/ADTR1.0-release.apk" class="btn btn-primary" download>Download Android (APK)</a>
+    <a id="win-download" href="https://github.com/CheepyBBQ/ADayToRemember/releases/latest" class="btn btn-primary" download>Download Windows (.zip)</a>
+    <a id="apk-download" href="https://github.com/CheepyBBQ/ADayToRemember/releases/latest" class="btn btn-primary" download>Download Android (APK)</a>
   </div>
-  <br>
-    <div style = "text-align: center"><span class="v">DISCLAIMER:</span><br><span class="k">Generative AI tools were utilized in the creation of certain visual and audio assets within this game. This will be changed as we update the game</span> </div>
-  
 </section>
+
+<script>
+  fetch('https://api.github.com/repos/CheepyBBQ/ADayToRemember/releases/latest')
+    .then(res => res.json())
+    .then(release => {
+      if (!release.assets) return;
+
+      const winAsset = release.assets.find(asset => asset.name.endsWith('-pc.zip'));
+      const apkAsset = release.assets.find(asset => asset.name.endsWith('.apk'));
+
+      if (winAsset) document.getElementById('win-download').href = winAsset.browser_download_url;
+      if (apkAsset) document.getElementById('apk-download').href = apkAsset.browser_download_url;
+    })
+    .catch(() => {
+      // Falls back to the /releases/latest page if the API request fails
+    });
+</script>
 
 <section id="faq">
   <div class="container">
