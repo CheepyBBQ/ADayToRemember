@@ -1,0 +1,109 @@
+{
+ "synopsisQA": [
+  [
+   "Who are you playing?",
+   "Carlos, a university student living with his mother, Amelia. It's May 16th — an ordinary morning, until it happens again. And again."
+  ],
+  [
+   "Where and when does it take place?",
+   "A single Filipino university town — Carlos's house, his campus, the places just outside it — compressed into one day that keeps resetting itself while Carlos, alone, keeps his memories."
+  ],
+  [
+   "What's actually happening?",
+   "Every loop, the world plays out the same on the surface: the same jokes, the same routes, the same small kindnesses. Carlos starts using the repetition on purpose — following the people closest to him instead of just moving past them — and finds that everyone around him is quietly carrying something he never thought to ask about."
+  ],
+  [
+   "What's the actual conflict?",
+   "Not the loop itself. The loop is just what makes it possible to finally pay attention. The real conflict is Carlos, and the people who love him, all separately deciding it's easier to protect each other with silence than to say the hard thing out loud."
+  ],
+  [
+   "What makes it different?",
+   "The loop isn't a puzzle to solve or a time limit to beat. There's no clock counting down and no \"correct\" order. It's a practice space — for noticing, for asking, for choosing to walk toward a hard conversation instead of away from it."
+  ],
+  [
+   "What do you actually do?",
+   "Walk through the same day from different angles. Talk to the people in Carlos's life. Choose how honest to be. Some choices unlock a memory. Every ending is really the same ending, arrived at from a different direction."
+  ]
+ ],
+ "journal": [
+  "\"Woke up. Same ceiling, same crack in the plaster, same six-forty light through the same window. Told myself it was déjà vu. It's been déjà vu for a while now.\"",
+  "\"Miguel made the same joke. Sofia rounded up the same three minutes. Nobody else seems to notice the day repeating — so I've stopped mentioning it. I just started watching more closely instead.\"",
+  "\"I keep thinking there's a version of today where I actually ask the question. I haven't found it yet. But I think I'm getting closer.\""
+ ],
+ "synopsisSpoiler": [
+  "Ten years ago, Carlos's father Fernando drove out at night to help someone and never made it back. Everyone Carlos loves has spent the decade since building a quiet, separate way of not talking about it: his mother changes the channel before the memory finishes arriving; his best friend Miguel has privately blamed himself for a passing comment that sent Fernando out that night; his grandfather Lolo Ben has kept Fernando's garage chair warm for ten years without telling anyone why; his counselor once counseled his mother, in the same building, and has been holding one of her unfinished sentences ever since.",
+  "The loop is never explained as a device — no time machine, no curse. It functions the way grief itself does: the day keeps coming back until someone is ready to stop flinching from it. Carlos's arc across the game is choosing, path by path, to ask the question he's avoided for a decade — and the game's actual ending isn't about escaping the loop. It's the morning Carlos finally asks his mother what happened, in their kitchen, and she starts, for the first time, to answer."
+ ],
+ "aboutPills": [
+  [
+   "Genre",
+   "Psychological / narrative visual novel"
+  ],
+  [
+   "Engine",
+   "Ren'Py"
+  ],
+  [
+   "Platforms",
+   "Windows, Android"
+  ],
+  [
+   "Distribution",
+   "itch.io"
+  ]
+ ],
+ "aboutRows": [
+  [
+   "Narrative style",
+   "Branching dialogue, looping day structure"
+  ],
+  [
+   "Gameplay style",
+   "Point-and-click exploration, dialogue choices, minigames"
+  ],
+  [
+   "Setting",
+   "A university town in the Philippines"
+  ],
+  [
+   "Core concept",
+   "One day, repeated, used as a space to finally pay attention"
+  ],
+  [
+   "Intended audience",
+   "University-age players; anyone who's ever avoided a hard conversation"
+  ]
+ ],
+ "themes": [
+  "Grief",
+  "Guilt",
+  "Repetition",
+  "Memory",
+  "Family silence",
+  "Help-seeking",
+  "Found family",
+  "Quiet love"
+ ],
+ "aboutNote": "A Day to Remember began as a thesis project exploring whether an interactive narrative could give players a low-stakes space to practice the parts of hard conversations — noticing, asking, staying — that are difficult to practice anywhere else. It leans on decision theory and experiential learning as its backbone: the belief that people build confidence for real confrontations by rehearsing smaller ones first, on a day that's willing to give them as many tries as they need.",
+ "storyBlocks": [
+  {
+   "h": "The day that repeats",
+   "p": [
+    "Every loop begins the same way: Carlos wakes up in his room on the morning of May 16th. The people around him — his mother, his friends, his professors — move through the day exactly as they did the loop before, with no memory of having lived it. Only Carlos carries anything forward: what he's learned, what he's noticed, and, eventually, a journal that keeps the details straight when his own memory starts to blur between mornings.",
+    "The game never explains the loop mechanically, and it's not trying to be solved like a puzzle. It behaves the way an unresolved grief behaves in a family that's decided not to talk about it — the same morning, the same silences, until somebody is finally ready to say the thing out loud."
+   ]
+  },
+  {
+   "h": "Five people, five mornings",
+   "p": [
+    "Once Carlos starts paying attention, the day opens up into five directions: three friends he can choose to follow (Miguel, Sofia, and Dr. Rivera, his counselor), his grandfather Lolo Ben, and — waiting at the end of all of them — his mother, Amelia. Each path is its own short story with its own small, specific ache. None of them is really about solving a mystery. They're about a person deciding to ask instead of assume."
+   ]
+  }
+ ],
+ "storySpoiler": [
+  "<strong>What actually happened to Fernando.</strong> Ten years before the game begins, Carlos's father Fernando drove out at night because someone he loved needed him — no more complicated than that, and no less. He didn't come back. The people closest to him each quietly decided they were somehow responsible for the shape of that night, and each has spent a decade managing that belief alone instead of out loud.",
+  "<strong>What each path reveals.</strong> Miguel has believed for ten years that an offhand comment of his was what sent Fernando out that night. Sofia's path is more about her own unrelated grief and the quiet correspondence Carlos develops with her across the loops. Dr. Rivera, Carlos's school counselor, once counseled Amelia herself in the same office, three sessions, a decade ago — and has been holding a note she left unfinished ever since: <em>\"If he forgets, I can stop remembering.\"</em> Lolo Ben has kept Fernando's garage chair and radio in working order the entire time, not because he forgot, but because he didn't want the room to go silent along with everything else.",
+  "<strong>The ending.</strong> Every companion path converges on the same final morning: Carlos, having finally learned to ask instead of assume, sits his mother down in their kitchen and asks her what really happened the day his father died — not the version she gave a ten-year-old. The game's actual climax isn't a twist. It's Amelia starting to answer."
+ ],
+ "heroTagline": "Carlos wakes up on May 16th. Then he wakes up on May 16th again. The people around him don't notice — but he's starting to notice them."
+}
